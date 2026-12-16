@@ -40,7 +40,7 @@ h3 { margin: 0 0 .3rem; font-size: 1.1rem; }
 
 .hero { display: grid; grid-template-columns: 1fr 260px; gap: 3rem; align-items: center; min-height: 70vh; }
 .hero .photo { max-width: 260px; }
-img.photo { width: 100%; object-fit: cover; border: none; }
+img.photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border: none; box-shadow: 0 10px 30px rgba(0,0,0,.12); }
 .sub { color: var(--accent); font-weight: 600; font-size: .9rem; margin: 0 0 .6rem; }
 .timeline li ul { margin: .4rem 0 0; padding-left: 1.1rem; color: var(--muted); }
 .timeline li ul li { padding: 0 0 .35rem; position: static; }
