@@ -45,6 +45,7 @@ img.photo { width: 100%; object-fit: cover; border: none; }
 .timeline li ul { margin: .4rem 0 0; padding-left: 1.1rem; color: var(--muted); }
 .timeline li ul li { padding: 0 0 .35rem; position: static; }
 .timeline li ul li::before { display: none; }
+.subhead { margin: 2.2rem 0 1rem; font-size: .85rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .ticks { list-style: none; padding: 0; margin: 1.5rem 0 0; }
 .ticks li { padding-left: 1.6rem; position: relative; margin-bottom: .5rem; }
 .ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
